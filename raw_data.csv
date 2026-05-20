@@ -1,0 +1,11 @@
+transaction_id,date,customer,category,quantity,price
+1,2026-01-05,Alice,Electronics,2,500
+2,2026-01-06,Bob,Furniture,1,1200
+3,2026-01-07,Charlie,Electronics,3,450
+4,2026-01-08,Alice,Clothing,5,40
+5,2026-01-09,Diana,Furniture,2,800
+6,2026-01-10,Eve,Clothing,4,35
+7,2026-01-11,Bob,Electronics,1,600
+8,2026-01-12,Charlie,Furniture,1,1500
+9,2026-01-13,Diana,Clothing,2,50
+10,2026-01-14,Eve,Electronics,5,300
